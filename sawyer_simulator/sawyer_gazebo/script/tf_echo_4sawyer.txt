@@ -1,0 +1,36 @@
+rosrun tf tf_echo right_arm_base_link right_l0
+    - Translation: [0.000, 0.000, 0.080]
+    - Rotation: in RPY (radian) [0.000, 0.000, -0.285]
+
+rosrun tf tf_echo right_l0 right_l1
+    - Translation: [0.081, 0.050, 0.237]
+    - Rotation: in RPY (radian) [1.571, 0.349, 3.142]
+
+rosrun tf tf_echo right_l1 right_l2
+    - Translation: [0.000, -0.140, 0.142]
+    - Rotation: in RPY (radian) [1.571, -0.005, 0.000]
+            
+rosrun tf tf_echo right_l2 right_l3
+    - Translation: [0.000, -0.042, 0.260]
+    - Rotation: in RPY (radian) [-1.571, 0.244, 0.000]
+            
+rosrun tf tf_echo right_l3 right_l4
+    - Translation: [0.000, -0.125, -0.127]
+    - Rotation: in RPY (radian) [1.571, 0.068, -0.000]
+
+rosrun tf tf_echo right_l4 right_l5
+    - Translation: [0.000, 0.031, 0.275]
+    - Rotation: in RPY (radian) [-1.571, -0.086, -0.000]
+
+rosrun tf tf_echo right_l5 right_l6
+    - Translation: [0.000, -0.110, 0.105]
+    - Rotation: in RPY (radian) [-1.571, -0.153, -3.142]
+
+rosrun tf tf_echo right_l6 right_hand
+    - Translation: [0.000, 0.000, 0.025]
+    - Rotation: in RPY (radian) [0.000, -0.000, 1.571]
+                
+                
+
+            
+                
